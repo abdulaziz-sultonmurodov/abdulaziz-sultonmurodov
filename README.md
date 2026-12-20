@@ -14,8 +14,6 @@
 
 ## About me
 
-I'm a full-stack engineer in Tashkent, Uzbekistan. I work remotely for [StudySpaces](https://studyspaces.com), a company in Tampa, Florida.
-
 - **At work:** web apps with React, Next.js and TypeScript
 - **After work:** small 3D games and side projects
 
