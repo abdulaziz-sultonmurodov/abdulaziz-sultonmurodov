@@ -31,7 +31,7 @@ def wave(y, height, length, shift=0):
 def banner():
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" role="img" '
-        f'aria-label="Abdulaziz Sultonmurodov, front-end engineer" {FONT}>'
+        f'aria-label="Abdulaziz Sultonmurodov, full-stack engineer" {FONT}>'
         "<style>.w{animation:slide linear infinite}.a{animation-duration:26s}.b{animation-duration:18s;animation-direction:reverse}"
         ".c{animation-duration:12s}.sun{animation:rise 1.6s ease-out both}"
         "@keyframes slide{to{transform:translateX(-400px)}}@keyframes rise{from{transform:translateY(70px)}}"
@@ -44,7 +44,7 @@ def banner():
         f'<path class="w b" d="{wave(194, 14, 400, 400)}" fill="#14606C" opacity=".85"/>'
         f'<path class="w c" d="{wave(214, 11, 200)}" fill="#0B3A4A"/>'
         '<text x="48" y="92" font-size="54" font-weight="700" fill="#fff">Abdulaziz Sultonmurodov</text>'
-        '<text x="50" y="134" font-size="27" font-weight="500" fill="#DDF3F1">Front-end engineer at StudySpaces</text>'
+        '<text x="50" y="134" font-size="27" font-weight="500" fill="#DDF3F1">Full-stack engineer at StudySpaces</text>'
         "</g></svg>")
 
 

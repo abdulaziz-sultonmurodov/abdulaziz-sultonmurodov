@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/banner.svg" width="100%" alt="Abdulaziz Sultonmurodov, front-end engineer at StudySpaces">
+  <img src="images/banner.svg" width="100%" alt="Abdulaziz Sultonmurodov, full-stack engineer at StudySpaces">
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 
 ## About me
 
-I'm a front-end engineer at [StudySpaces](https://studyspaces.com), Tampa, Florida.
+I'm a full-stack engineer in Tashkent, Uzbekistan. I work remotely for [StudySpaces](https://studyspaces.com), a company in Tampa, Florida.
 
 - **At work:** web apps with React, Next.js and TypeScript
 - **After work:** small 3D games and side projects
