@@ -23,10 +23,13 @@
   <img src="icons/react.svg" width="48" alt="React" title="React">
   <img src="icons/nextjs.svg" width="48" alt="Next.js" title="Next.js">
   <img src="icons/typescript.svg" width="48" alt="TypeScript" title="TypeScript">
-  <img src="icons/javascript.svg" width="48" alt="JavaScript" title="JavaScript">
-  <img src="icons/tailwindcss.svg" width="48" alt="Tailwind CSS" title="Tailwind CSS">
-  <img src="icons/html.svg" width="48" alt="HTML" title="HTML">
-  <img src="icons/css.svg" width="48" alt="CSS" title="CSS">
+  <img src="icons/nodejs.svg" width="48" alt="Node.js" title="Node.js">
+  <img src="icons/python.svg" width="48" alt="Python" title="Python">
+  <img src="icons/fastapi.svg" width="48" alt="FastAPI" title="FastAPI">
+  <img src="icons/postgresql.svg" width="48" alt="PostgreSQL" title="PostgreSQL">
+  <img src="icons/docker.svg" width="48" alt="Docker" title="Docker">
+  <img src="icons/threejs.svg" width="48" alt="Three.js" title="Three.js">
+  <img src="icons/unity.svg" width="48" alt="Unity" title="Unity">
 </p>
 
 <details>
@@ -36,30 +39,22 @@
 **Front end**
 
 <p>
+  <img src="icons/javascript.svg" width="48" alt="JavaScript" title="JavaScript">
+  <img src="icons/tailwindcss.svg" width="48" alt="Tailwind CSS" title="Tailwind CSS">
   <img src="icons/redux.svg" width="48" alt="Redux" title="Redux">
   <img src="icons/sass.svg" width="48" alt="Sass" title="Sass">
   <img src="icons/vite.svg" width="48" alt="Vite" title="Vite">
-  <img src="icons/figma.svg" width="48" alt="Figma" title="Figma">
+  <img src="icons/html.svg" width="48" alt="HTML" title="HTML">
+  <img src="icons/css.svg" width="48" alt="CSS" title="CSS">
 </p>
 
-**Back end and data**
+**Data and tools**
 
 <p>
-  <img src="icons/nodejs.svg" width="48" alt="Node.js" title="Node.js">
-  <img src="icons/python.svg" width="48" alt="Python" title="Python">
-  <img src="icons/fastapi.svg" width="48" alt="FastAPI" title="FastAPI">
-  <img src="icons/postgresql.svg" width="48" alt="PostgreSQL" title="PostgreSQL">
   <img src="icons/mongodb.svg" width="48" alt="MongoDB" title="MongoDB">
   <img src="icons/prisma.svg" width="48" alt="Prisma" title="Prisma">
-  <img src="icons/docker.svg" width="48" alt="Docker" title="Docker">
   <img src="icons/git.svg" width="48" alt="Git" title="Git">
-</p>
-
-**3D and games**
-
-<p>
-  <img src="icons/threejs.svg" width="48" alt="Three.js" title="Three.js">
-  <img src="icons/unity.svg" width="48" alt="Unity" title="Unity">
+  <img src="icons/figma.svg" width="48" alt="Figma" title="Figma">
 </p>
 
 </details>
